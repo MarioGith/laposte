@@ -1,0 +1,6 @@
+# robots.txt pour Tarifs Postaux 2026
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://votre-domaine.com/tarifs-postaux-2026/sitemap.xml
