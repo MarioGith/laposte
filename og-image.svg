@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#003da5"/>
+      <stop offset="100%" style="stop-color:#001d52"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGradient)"/>
+
+  <!-- Decorative elements -->
+  <circle cx="1100" cy="100" r="200" fill="#ffcd00" opacity="0.1"/>
+  <circle cx="100" cy="530" r="150" fill="#ffcd00" opacity="0.1"/>
+
+  <!-- Yellow accent bar -->
+  <rect x="0" y="0" width="1200" height="8" fill="#ffcd00"/>
+
+  <!-- Main content area -->
+  <rect x="60" y="80" width="1080" height="470" rx="20" fill="white" opacity="0.05"/>
+
+  <!-- Year badge -->
+  <rect x="60" y="60" width="140" height="50" rx="25" fill="#ffcd00"/>
+  <text x="130" y="95" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#003da5" text-anchor="middle">2026</text>
+
+  <!-- Main title -->
+  <text x="600" y="200" font-family="Arial, sans-serif" font-size="72" font-weight="bold" fill="white" text-anchor="middle">Tarifs Postaux</text>
+  <text x="600" y="280" font-family="Arial, sans-serif" font-size="56" fill="#ffcd00" text-anchor="middle">La Poste</text>
+
+  <!-- Subtitle -->
+  <text x="600" y="360" font-family="Arial, sans-serif" font-size="28" fill="white" opacity="0.9" text-anchor="middle">Guide complet des tarifs d'envoi</text>
+
+  <!-- Service tags -->
+  <g transform="translate(600, 420)">
+    <!-- Colissimo -->
+    <rect x="-480" y="0" width="180" height="45" rx="22" fill="#ffcd00"/>
+    <text x="-390" y="30" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#003da5" text-anchor="middle">Colissimo</text>
+
+    <!-- Lettre Suivie -->
+    <rect x="-270" y="0" width="180" height="45" rx="22" fill="white" opacity="0.2"/>
+    <text x="-180" y="30" font-family="Arial, sans-serif" font-size="20" font-weight="600" fill="white" text-anchor="middle">Lettre Suivie</text>
+
+    <!-- Lettre Verte -->
+    <rect x="-60" y="0" width="180" height="45" rx="22" fill="white" opacity="0.2"/>
+    <text x="30" y="30" font-family="Arial, sans-serif" font-size="20" font-weight="600" fill="white" text-anchor="middle">Lettre Verte</text>
+
+    <!-- Chronopost -->
+    <rect x="150" y="0" width="180" height="45" rx="22" fill="white" opacity="0.2"/>
+    <text x="240" y="30" font-family="Arial, sans-serif" font-size="20" font-weight="600" fill="white" text-anchor="middle">Chronopost</text>
+
+    <!-- Recommandee -->
+    <rect x="360" y="0" width="180" height="45" rx="22" fill="white" opacity="0.2"/>
+    <text x="450" y="30" font-family="Arial, sans-serif" font-size="18" font-weight="600" fill="white" text-anchor="middle">Recommandee</text>
+  </g>
+
+  <!-- Price examples -->
+  <g transform="translate(600, 520)">
+    <text x="-300" y="0" font-family="Arial, sans-serif" font-size="18" fill="white" opacity="0.7" text-anchor="middle">Timbre vert</text>
+    <text x="-300" y="30" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#ffcd00" text-anchor="middle">1,52 €</text>
+
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="18" fill="white" opacity="0.7" text-anchor="middle">Colissimo 250g</text>
+    <text x="0" y="30" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#ffcd00" text-anchor="middle">5,49 €</text>
+
+    <text x="300" y="0" font-family="Arial, sans-serif" font-size="18" fill="white" opacity="0.7" text-anchor="middle">Lettre suivie 20g</text>
+    <text x="300" y="30" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#ffcd00" text-anchor="middle">2,02 €</text>
+  </g>
+
+  <!-- Bottom yellow bar -->
+  <rect x="0" y="622" width="1200" height="8" fill="#ffcd00"/>
+
+  <!-- Itsemi branding -->
+  <g transform="translate(1050, 580)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="14" fill="white" opacity="0.6" text-anchor="middle">by Itsemi</text>
+  </g>
+</svg>
